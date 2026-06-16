@@ -16,20 +16,21 @@
   ];
 
   const skills = [
-    { kind: 'text', label: 'Angular' },
+    { kind: 'text', label: 'Svelte / SvelteKit' },
     { kind: 'text', label: 'TypeScript' },
+    { kind: 'text', label: 'Angular' },
     { kind: 'text', label: 'C# / ASP.NET' },
+    { kind: 'text', label: 'REST APIs' },
     { kind: 'text', label: 'MS SQL Server' },
+    { kind: 'text', label: 'RxJS' },
+    { kind: 'text', label: 'HTML & CSS' },
+    { kind: 'text', label: 'LESS / SCSS' },
+    { kind: 'text', label: 'Webpack' },
+    { kind: 'text', label: 'Node.js' },
     { kind: 'text', label: 'Azure DevOps' },
     { kind: 'text', label: 'Git' },
-    { kind: 'text', label: 'HTML & CSS' },
-    { kind: 'text', label: 'Webpack' },
-    { kind: 'text', label: 'LESS / SCSS' },
-    { kind: 'text', label: 'REST APIs' },
-    { kind: 'text', label: 'SvelteKit' },
-    { kind: 'text', label: 'Node.js' },
-    { kind: 'text', label: 'RxJS' },
     { kind: 'text', label: 'Agile / Scrum' },
+    { kind: 'text', label: 'LaunchDarkly' },
   ];
 </script>
 
@@ -58,7 +59,7 @@
   <FloatingSparkles count={14} />
 
   <div class="hero-content">
-    <EyebrowPill>SE3 · Anglepoint · Open to opportunities</EyebrowPill>
+    <EyebrowPill>Software Engineer · Filevine · Open to opportunities</EyebrowPill>
 
     <h1 class="hero-name">
       <GradientText>Nick Brown</GradientText>
@@ -139,8 +140,13 @@
       subsystems during a major .NET solution migration.
     </p>
     <p>
-      I'm currently an SE3 at Anglepoint, mentoring junior engineers and leading features
-      end-to-end. I'm also exploring what's next.
+      I'm currently a Software Engineer at <strong>Filevine</strong> — a legal operations
+      platform built for law firms — working on the frontend with Svelte and TypeScript. It's
+      a different domain than enterprise SAM, but the same discipline: complex data, real
+      users, and software that has to work.
+    </p>
+    <p>
+      I'm also open to what's next.
     </p>
     <p class="about-hobbies">
       When I'm not at a keyboard: Road biking · Mountain biking · Trail running ·
@@ -197,9 +203,29 @@
     <div class="experience-grid">
 
       <GlassCard glowOnHover>
+        <div class="pui-glass-card__icon">⚖️</div>
+        <h3 class="pui-glass-card__title">Software Engineer</h3>
+        <p class="card-period">Filevine · Sep 2024 – Present · Remote</p>
+        <ul class="card-bullets">
+          <li>
+            Frontend engineer on a legal operations platform used by thousands of law firms —
+            AI-powered case management, document automation, intake, and deadline tracking
+          </li>
+          <li>
+            Building with Svelte and TypeScript, applying years of enterprise Angular
+            experience to a modern reactive stack
+          </li>
+          <li>
+            Shipping product in a fully remote, fast-moving legal tech company where the
+            software directly shapes how legal professionals do their work every day
+          </li>
+        </ul>
+      </GlassCard>
+
+      <GlassCard glowOnHover>
         <div class="pui-glass-card__icon">⚡</div>
         <h3 class="pui-glass-card__title">Software Engineer 3</h3>
-        <p class="card-period">Anglepoint · Nov 2022 – Present</p>
+        <p class="card-period">Anglepoint · Nov 2022 – Sep 2024</p>
         <ul class="card-bullets">
           <li>
             Frontend subject matter expert on a major .NET solution migration — responsible for
