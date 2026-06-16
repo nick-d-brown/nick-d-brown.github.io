@@ -24,15 +24,18 @@
     { kind: 'text', label: 'Git' },
     { kind: 'text', label: 'HTML & CSS' },
     { kind: 'text', label: 'Webpack' },
-    { kind: 'text', label: 'LESS' },
-    { kind: 'text', label: 'Agile' },
+    { kind: 'text', label: 'LESS / SCSS' },
+    { kind: 'text', label: 'REST APIs' },
     { kind: 'text', label: 'SvelteKit' },
     { kind: 'text', label: 'Node.js' },
+    { kind: 'text', label: 'RxJS' },
+    { kind: 'text', label: 'Agile / Scrum' },
   ];
 </script>
 
 <svelte:head>
   <title>Nick Brown — Software Engineer</title>
+  <meta name="description" content="Nick Brown is a Software Engineer 3 with 5+ years of enterprise experience and a rare PM → engineering arc. Angular, TypeScript, C#, ASP.NET." />
 </svelte:head>
 
 <!-- NAV -->
@@ -55,7 +58,7 @@
   <FloatingSparkles count={14} />
 
   <div class="hero-content">
-    <EyebrowPill>SE3 · Anglepoint · 5+ Years</EyebrowPill>
+    <EyebrowPill>SE3 · Anglepoint · Open to opportunities</EyebrowPill>
 
     <h1 class="hero-name">
       <GradientText>Nick Brown</GradientText>
@@ -63,24 +66,25 @@
 
     <p class="hero-role">
       <WordRoll
-        words={['Software Engineer', 'Frontend Specialist', 'Full Stack Developer', 'Technical Lead']}
+        words={['Software Engineer', 'Frontend Specialist', 'Product-Minded Engineer', 'Technical Lead']}
         gradient
         intervalMs={2500}
       />
     </p>
 
     <p class="hero-sub">
-      Building enterprise software that ships, scales, and doesn't make you cry at 2am.
+      I've shipped the roadmap and written the code to build it.<br />
+      That combination is rarer than it sounds.
     </p>
 
     <div class="hero-actions">
-      <a href="#experience" class="pui-btn pui-btn--glow pui-btn--lg">View My Work</a>
+      <a href="#about" class="pui-btn pui-btn--glow pui-btn--lg">Learn More</a>
       <a
-        href="https://github.com/nick-d-brown"
+        href="https://www.linkedin.com/in/nicholasd-brown/"
         target="_blank"
         rel="noopener noreferrer"
         class="pui-btn pui-btn--ghost pui-btn--lg"
-      >GitHub</a>
+      >LinkedIn</a>
     </div>
   </div>
 </section>
@@ -92,13 +96,13 @@
       <span class="stat-number">
         <StatCounter target={5} durationMs={1200} format={(n) => `${n}+`} />
       </span>
-      <span class="stat-label">Years Engineering</span>
+      <span class="stat-label">Years of Engineering</span>
     </div>
     <div class="stat-item">
       <span class="stat-number">
         <StatCounter target={33} durationMs={1500} format={(n) => `${n}%`} />
       </span>
-      <span class="stat-label">User Growth Driven</span>
+      <span class="stat-label">MAU Growth as PM</span>
     </div>
     <div class="stat-item">
       <span class="stat-number">2×</span>
@@ -110,25 +114,78 @@
 <!-- ABOUT -->
 <section id="about" class="section about-section">
   <EyebrowPill icon={false}>About</EyebrowPill>
-  <h2 class="section-heading">A little about me</h2>
+  <h2 class="section-heading">The longer version</h2>
   <div class="about-text">
     <p>
-      I'm a full stack engineer with 5+ years at <strong>Anglepoint</strong> — the kind of
-      tenure that means I've been both the person who refactors the entire codebase and the
-      person who defined what to build in the first place.
+      Most engineers know <em>what</em> to build. Fewer know <em>why it matters</em> — or how
+      to fight for the right thing when timelines, stakeholders, and competing priorities all
+      pull in different directions.
     </p>
     <p>
-      I've moved from SE2 → Product Manager → SE3, which gives me a perspective most engineers
-      don't have: I've sat in user interviews, written product specs, prioritized roadmaps
-      against competing stakeholders, and then personally implemented the features.
+      I spent two years as a <strong>Product Manager at Anglepoint</strong> before returning to
+      engineering as an SE3. That stretch — sitting in user research sessions, writing specs,
+      defending roadmap decisions to leadership, and watching features live or die in the
+      market — fundamentally changed how I write code. I build things I've personally seen
+      users struggle with. I scope features with the delivery pressure of someone who's been
+      accountable for the timeline. I review PRs knowing what the feature is trying to do, not
+      just whether the syntax compiles.
     </p>
     <p>
-      Formally educated in Environmental Studies &amp; Geography at the University of Utah —
-      I approach systems thinking from a surprisingly nonlinear direction.
+      On the technical side, I've spent five years as a full stack engineer on an enterprise
+      <strong>Software Asset Management platform</strong> — the kind of product where correctness
+      matters, scale is a given, and "it worked in dev" is never a good enough answer. I led a
+      full AngularJS-to-Angular migration with one other engineer, built REST APIs consumed by
+      thousands of users, and acted as the frontend subject matter expert across multiple
+      subsystems during a major .NET solution migration.
+    </p>
+    <p>
+      I'm currently an SE3 at Anglepoint, mentoring junior engineers and leading features
+      end-to-end. I'm also exploring what's next.
     </p>
     <p class="about-hobbies">
-      Road biking · Mountain biking · Trail running · Paddle boarding · RV travels · Opinionated beer tasting
+      When I'm not at a keyboard: Road biking · Mountain biking · Trail running ·
+      Paddle boarding · RV travels · Opinionated beer tasting
     </p>
+  </div>
+</section>
+
+<!-- DIFFERENTIATORS -->
+<section class="section diff-section">
+  <EyebrowPill icon={false}>What I bring</EyebrowPill>
+  <h2 class="section-heading">Why it's different</h2>
+  <div class="diff-grid">
+
+    <GlassCard glowOnHover>
+      <div class="pui-glass-card__icon">🧭</div>
+      <h3 class="pui-glass-card__title">Product intuition, built in.</h3>
+      <p class="pui-glass-card__body">
+        Two years owning a product roadmap means I understand what features are worth fighting
+        for, how to scope against real constraints, and how engineering decisions ripple into
+        user outcomes. I don't need product to explain why something matters — I already know.
+      </p>
+    </GlassCard>
+
+    <GlassCard glowOnHover>
+      <div class="pui-glass-card__icon">⚙️</div>
+      <h3 class="pui-glass-card__title">Frontend depth, not breadth.</h3>
+      <p class="pui-glass-card__body">
+        Angular specialist with five years on a complex, multi-subsystem enterprise application.
+        I've done the full AngularJS-to-Angular migration, owned the frontend architecture,
+        and shipped features that had to work for thousands of users from day one. I write code
+        that the next engineer will thank you for.
+      </p>
+    </GlassCard>
+
+    <GlassCard glowOnHover>
+      <div class="pui-glass-card__icon">🤝</div>
+      <h3 class="pui-glass-card__title">Engineering culture, not just code.</h3>
+      <p class="pui-glass-card__body">
+        I've mentored junior engineers, conducted code reviews with an eye for growth rather
+        than just correctness, and contributed to hiring decisions. I care about the team
+        around me as much as the codebase. Good culture compounds.
+      </p>
+    </GlassCard>
+
   </div>
 </section>
 
@@ -144,10 +201,22 @@
         <h3 class="pui-glass-card__title">Software Engineer 3</h3>
         <p class="card-period">Anglepoint · Nov 2022 – Present</p>
         <ul class="card-bullets">
-          <li>Led major .NET solution migration as frontend subject matter expert</li>
-          <li>Planned and shipped major features from design through deployment</li>
-          <li>Conducted code reviews and mentored junior engineers</li>
-          <li>Contributed to engineering hiring panel — interviews, resume reviews, selection</li>
+          <li>
+            Frontend subject matter expert on a major .NET solution migration — responsible for
+            two subsystems from architecture decisions through deployment
+          </li>
+          <li>
+            Led multiple features end-to-end: requirements, implementation, code review, and
+            rollout, with full accountability for delivery
+          </li>
+          <li>
+            Mentored junior engineers through code reviews focused on building understanding,
+            not just fixing bugs
+          </li>
+          <li>
+            Joined the engineering hiring panel — interviewed candidates, reviewed resumes,
+            and helped define what "good" looks like at the SE level
+          </li>
         </ul>
       </GlassCard>
 
@@ -156,10 +225,22 @@
         <h3 class="pui-glass-card__title">Product Manager</h3>
         <p class="card-period">Anglepoint · Oct 2020 – Nov 2022</p>
         <ul class="card-bullets">
-          <li>Grew monthly active users by 33%</li>
-          <li>Led product to Gartner industry leader recognition 2 years running</li>
-          <li>Drove feature planning from user research through development prioritization</li>
-          <li>Aligned roadmap with company strategy and set realistic delivery expectations</li>
+          <li>
+            Grew monthly active users by 33% through a combination of targeted feature work,
+            user research, and tighter alignment between product and engineering
+          </li>
+          <li>
+            Led the product through Gartner industry leader recognition two years in a row —
+            coordinating positioning, roadmap, and delivery across the company
+          </li>
+          <li>
+            Built the feedback loop between users and the engineering team: synthesized
+            qualitative research into actionable specs with clear acceptance criteria
+          </li>
+          <li>
+            Managed competing stakeholder priorities and set realistic timelines that the
+            engineering team could actually hit
+          </li>
         </ul>
       </GlassCard>
 
@@ -168,10 +249,22 @@
         <h3 class="pui-glass-card__title">Software Engineer 2</h3>
         <p class="card-period">Anglepoint · Aug 2018 – Oct 2020</p>
         <ul class="card-bullets">
-          <li>Migrated the majority of an enterprise codebase from AngularJS to Angular</li>
-          <li>Built REST APIs and integrated third-party services</li>
-          <li>Full stack development on a proprietary project management platform</li>
-          <li>Established consistent visual design system across the product</li>
+          <li>
+            Co-led the migration of a large enterprise codebase from AngularJS to Angular —
+            two engineers, live production product, no big-bang rewrite
+          </li>
+          <li>
+            Worked as a full stack engineer: Angular on the frontend, C#/ASP.NET on the back,
+            MS SQL Server for data — across a proprietary project management platform
+          </li>
+          <li>
+            Built and consumed REST APIs, integrated third-party publisher data sources, and
+            reviewed and adopted new npm and NuGet packages into the stack
+          </li>
+          <li>
+            Championed a consistent visual design system — standardized fonts, spacing,
+            components, and layout patterns that made the product feel like one thing
+          </li>
         </ul>
       </GlassCard>
 
@@ -190,25 +283,29 @@
 
 <!-- CONTACT -->
 <section id="contact" class="contact-section">
-  <p class="contact-eyebrow">Let's talk.</p>
+  <p class="contact-eyebrow">Open to what's next.</p>
   <h2 class="contact-heading">
-    <GradientText>Get in touch</GradientText>
+    <GradientText>Let's talk</GradientText>
   </h2>
+  <p class="contact-sub">
+    Whether you're hiring, collaborating, or just want to argue about frontend architecture —
+    I'm easy to reach.
+  </p>
   <div class="contact-buttons">
-    <a
-      href="https://github.com/nick-d-brown"
-      target="_blank"
-      rel="noopener noreferrer"
-      class="pui-btn pui-btn--glow pui-btn--lg"
-    >GitHub</a>
     <a
       href="https://www.linkedin.com/in/nicholasd-brown/"
       target="_blank"
       rel="noopener noreferrer"
-      class="pui-btn pui-btn--ghost pui-btn--lg"
+      class="pui-btn pui-btn--glow pui-btn--lg"
     >LinkedIn</a>
     <a href="mailto:n.brown.professional@gmail.com" class="pui-btn pui-btn--ghost pui-btn--lg">
       Email Me
     </a>
+    <a
+      href="https://github.com/nick-d-brown"
+      target="_blank"
+      rel="noopener noreferrer"
+      class="pui-btn pui-btn--ghost pui-btn--lg"
+    >GitHub</a>
   </div>
 </section>
